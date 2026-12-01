@@ -1,0 +1,4 @@
+symbol,trading_days,analysis_start_date,analysis_end_date,avg_daily_return_pct,annualized_avg_return_pct,annualized_volatility_pct,best_daily_return_pct,worst_daily_return_pct,maximum_drawdown_pct,sharpe_ratio
+NIFTY50,1235,2021-11-24,2026-11-23,0.0339,8.5313,13.9407,3.8183,-5.9294,-16.4659,0.1816
+RELIANCE,1236,2021-11-24,2026-11-23,0.0283,7.1396,22.8008,11.5976,-7.4851,-27.1758,0.05
+TCS,1236,2021-11-24,2026-11-23,-0.0056,-1.4047,22.9734,6.7906,-8.3861,-53.3934,-0.3223
